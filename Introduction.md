@@ -3,7 +3,6 @@
 
 # DX Access Control List (ACL) Access Policy Domain (APD) Server
 
-# Explanation 
 ## Introduction
 The Data Exchange (DX) Access Control List (ACL) based Access Policy Domain (APD)
 is used for creating, requesting and managing policy. Provider, provider delegates could
