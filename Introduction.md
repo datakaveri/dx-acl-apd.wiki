@@ -93,7 +93,7 @@ After the access request is created, all the information regarding access reques
 
 # How To Guide
 ## Setup and Installation
-SETUP and installation guide is available [here](./docs/SETUP-and-Installation.md)
+SETUP and installation guide is available [here](https://github.com/datakaveri/iudx-acl-apd/wiki/SETUP-and-Installation)
 
 # Tutorial
 ## Tutorials and Explanations
@@ -105,7 +105,7 @@ SETUP and installation guide is available [here](./docs/SETUP-and-Installation.m
 API docs are available [here](https://acl-apd.iudx.org.in/apis)
 
 ## FAQ
-FAQs are available [here](./FAQ.md)
+FAQs are available [here](https://github.com/datakaveri/iudx-acl-apd/wiki/FAQ)
 
 ## Contributing
 We follow Git Merge based workflow
