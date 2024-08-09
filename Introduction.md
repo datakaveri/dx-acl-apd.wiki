@@ -105,7 +105,7 @@ SETUP and installation guide is available [here](./docs/SETUP-and-Installation.m
 API docs are available [here](https://acl-apd.iudx.org.in/apis)
 
 ## FAQ
-FAQs are available [here](./docs/FAQ.md)
+FAQs are available [here](./FAQ.md)
 
 ## Contributing
 We follow Git Merge based workflow
