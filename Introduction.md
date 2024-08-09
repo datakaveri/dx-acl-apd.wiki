@@ -11,13 +11,13 @@ Policies are verified by Data Exchange (DX) Authentication Authorization and Acc
 allow consumer, consumer delegates to access the resource.
 
 <p align="center">
-<img src="./docs/acl-apd-overview.png">
+<img src="./acl-apd-overview.png">
 </p>
 
 ## Users and Roles
 - Shall be available in the docs page
 <div style="text-align: center;">
-<img src="./docs/users-and-roles.png" alt="Users and Roles" width="600" height="400"/>
+<img src="./users-and-roles.png" alt="Users and Roles" width="600" height="400"/>
 </div>
 
 - Tokens for a user could be created using DX AAA Server API : [link to the API docs](https://authorization.iudx.org.in/apis#tag/Token-APIs/operation/post-auth-v1-token) 
@@ -53,7 +53,7 @@ allow consumer, consumer delegates to access the resource.
 
 ## Solution Architecture
 The following block diagram shows different components/services used in implementing the ACL-APD server.
-![Solution Architecture](./docs/acl-apd-solution-architecture.png)
+![Solution Architecture](./acl-apd-solution-architecture.png)
 The above setup allows specific high load containers/services to scale with ease. Various services of the resource server are detailed in the sections below.
 
 ### API Server
