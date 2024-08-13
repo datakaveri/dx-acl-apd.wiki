@@ -1,2 +1,0 @@
-# Sidebar
-* [Home](Introduction.md)
