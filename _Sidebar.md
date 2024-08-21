@@ -1,0 +1,6 @@
+* [Home](Home.md)
+* [Solution Architecture](Solution_Architecture.md)
+* [Configurations](Configurations.md)
+* [Explanation](Explanation.md)
+* [SETUP and Installation](SETUP-and-Installation.md)
+* [FAQ](FAQ.md)
