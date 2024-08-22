@@ -46,7 +46,7 @@ Setup and Installation guide is available [here](./05-SETUP-and-Installation.md)
 API docs are available [here](https://acl-apd.iudx.org.in/apis)
 
 ## FAQ
-FAQs are available [here](06-FAQ.md)
+FAQs are available [here](./06-FAQ.md)
 
 ## Contributing
 Please find information about contributing [here](https://github.com/datakaveri/iudx-acl-apd/blob/main/CONTRIBUTING.md)
