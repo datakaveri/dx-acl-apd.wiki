@@ -40,7 +40,7 @@ Setup and Installation guide is available [here](./05-SETUP-and-Installation)
 
 # Tutorial
 ## Tutorials and Explanations
-- Videos are available [here](./example-tutorials)
+- Videos are available [here](./07-Tutorials)
 
 # Reference
 ## API Docs
