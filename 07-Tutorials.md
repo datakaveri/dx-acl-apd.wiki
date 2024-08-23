@@ -1,5 +1,7 @@
 # Tutorials
 
+## Unit Testing
+[Watch Unit Testing Video](./# Tutorials
 
 ## Unit Testing
 [Watch Unit Testing Video](./0-unit-testing.webm)
@@ -13,7 +15,7 @@
 [Watch API Integration Testing Video](./5-trying-out-api-and-integration-testing-3.webm)
 
 <video width="600" controls>
-  <source src="api-integration-testing.webm" type="video/webm">
+  <source src="./5-trying-out-api-and-integration-testing-3.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
 
@@ -21,7 +23,7 @@
 [Watch How to Get Access Token Video](./3-how-to-get-access-token-2.webm)
 
 <video width="600" controls>
-  <source src="how-to-get-access-token.webm" type="video/webm">
+  <source src="./3-how-to-get-access-token-2.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
 
@@ -29,7 +31,7 @@
 [Watch Database Migration Using Flyway Video](./6-db-migration-using-flyway.webm)
 
 <video width="600" controls>
-  <source src="db-migration-using-flyway.webm" type="video/webm">
+  <source src="./6-db-migration-using-flyway.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
 )
@@ -56,9 +58,9 @@
 </video>
 
 ## Database Migration Using Flyway
-[Watch Database Migration Using Flyway Video](./6-db-migration-using-flyway.webm)
+[Watch Database Migration Using Flyway Video](db-migration-using-flyway.webm)
 
 <video width="600" controls>
-  <source src="./6-db-migration-using-flyway.webm" type="video/webm">
+  <source src="db-migration-using-flyway.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
