@@ -56,9 +56,9 @@
 </video>
 
 ## Database Migration Using Flyway
-[Watch Database Migration Using Flyway Video](db-migration-using-flyway.webm)
+[Watch Database Migration Using Flyway Video](./6-db-migration-using-flyway.webm)
 
 <video width="600" controls>
-  <source src="db-migration-using-flyway.webm" type="video/webm">
+  <source src="./6-db-migration-using-flyway.webm" type="video/webm">
   Your browser does not support the video tag.
 </video>
