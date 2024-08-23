@@ -1,7 +1,7 @@
 # Tutorials
 
 
-## Unit Testing
+### Unit Testing
 [Watch Unit Testing Video](./unit-test.webm)
 
 <video width="600" controls>
@@ -9,7 +9,7 @@
   Your browser does not support the video tag.
 </video>
 
-## API Integration Testing
+### API Integration Testing
 [Watch API Integration Testing Video](./api-and-integration-testing.webm)
 
 <video width="600" controls>
@@ -17,7 +17,7 @@
   Your browser does not support the video tag.
 </video>
 
-## How to Get Access Token
+### How to Get Access Token
 [Watch How to Get Access Token Video](./how-to-get-access-token.webm)
 
 <video width="600" controls>
@@ -25,7 +25,7 @@
   Your browser does not support the video tag.
 </video>
 
-## Database Migration Using Flyway
+### Database Migration Using Flyway
 [Watch Database Migration Using Flyway Video](./db-migration-using-flyway.webm)
 
 <video width="600" controls>
