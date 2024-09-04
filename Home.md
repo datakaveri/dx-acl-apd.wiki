@@ -36,17 +36,10 @@ The features of the DX ACL APD is as follows:
 - Reference : [postman-collection](src/main/resources/DX-ACL-APD.postman_collection.json), [postman-environment](src/main/resources/DX-ACL-APD.postman_collection.json)
 
 
-  <video src="https://github.com/user-attachments/assets/3c142dd7-8596-4bd0-8bf3-49adcb3922fa" controls="controls" style="max-width: 730px;">
-  Watch Video
-  </video>
-
-  <video width="600" controls>
-  <source src="https://github.com/user-attachments/assets/3c142dd7-8596-4bd0-8bf3-49adcb3922fa" type="video/mp4">
+ <video width="600" controls>
+  <source src="./1-trying-out-api.mp4" type="video/mp4">
   Your browser does not support the video tag.
-  </video>
-
-
-  <iframe width="560" height="315" src="https://www.youtube.com/embed/l-wW8lJaDg8" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+</video>
 
 
 
