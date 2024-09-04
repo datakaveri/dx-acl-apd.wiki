@@ -35,7 +35,10 @@ The features of the DX ACL APD is as follows:
 - To try out the APIs, import the API collection, postman environment files in postman
 - Reference : [postman-collection](src/main/resources/DX-ACL-APD.postman_collection.json), [postman-environment](src/main/resources/DX-ACL-APD.postman_collection.json)
 
-[Download Video 1](https://github.com/user-attachments/assets/bc8aa7af-71a6-4623-8624-dae3e4964bd5)
+[Watch Video 1](https://github.com/user-attachments/assets/bc8aa7af-71a6-4623-8624-dae3e4964bd5)
+
+[Watch Video 2](https://github.com/user-attachments/assets/abc909da-e470-4ce8-a8a1-0c7c11ccbbe1)
+
 
 
 
